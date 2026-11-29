@@ -270,6 +270,27 @@ The learner requested a fresh pass through Phase 1. The historical statuses in t
 
 **Fresh-pass next activity:** Complete Lesson 06's knowledge check, then its practical. Complete outstanding checks and practicals before treating lessons as reviewed complete. Do not mark a lesson [✓] solely because the lesson explanation was delivered or the learner said "done".
 
+## Companion resource — AI Infrastructure Explained (KodeKloud)
+
+**Video:** [AI Infrastructure Explained: GPUs, vLLM, and LLM-D — Mumshad Mannambeth / KodeKloud](https://www.youtube.com/watch?v=hBzUokVYQkI&t=1470s)  
+**User-provided bookmark:** 24:30 (1,470 seconds). Keep this timestamp as the learner's starting/bookmark point; the curriculum does not assume that the timestamp itself is a chapter boundary.
+
+**How we will use it:** This is a companion architecture walkthrough, not a replacement for the six-phase curriculum and not a new phase. Revisit the relevant portions when the matching concepts are taught, then compare the video's architecture with our own designs and practical exercises.
+
+| Video subject | Where it fits in the canonical roadmap | Learning treatment |
+|---|---|---|
+| GPU compute, memory capacity and bandwidth | Phase 2 Lesson 07; Phase 3 Lessons 02–04; Phase 5 Lesson 07 | Understand GPU architecture, memory constraints and workload placement. On the MacBook M1, use conceptual/configuration exercises; do not claim NVIDIA GPU validation. |
+| Model serving, vLLM and batching | Phase 2 Lessons 03, 09–10; Phase 5 Lessons 01, 05–06 | Understand serving architecture, request handling, batching and the production vLLM design. Local hands-on uses Apple-silicon/CPU-compatible runtimes where appropriate. |
+| Prefill, decode, TTFT and TPOT | Phase 5 Lessons 01–04 | Connect request lifecycle to latency and throughput metrics. |
+| KV cache, prefix caching and memory pressure | Phase 5 Lesson 03; Phase 6 Lessons 01 and 03 | Understand cache growth, reuse, capacity limits, observability and capacity planning. |
+| Model parallelism and distributed inference | Phase 3 Lesson 10; Phase 5 Lessons 09 and 12 | Learn architecture and operational trade-offs; use diagrams/configuration exercises where multi-GPU hardware is unavailable. |
+| Cache-aware/load-aware routing and llm-d | Phase 3 Lessons 06–08 and 12; Phase 5 Lessons 12–13; Phase 6 Lessons 01–03 and 06 | Understand why generic round-robin routing can waste KV-cache reuse, and how inference-aware routing considers cache locality, available memory and queue depth. Study llm-d on Kubernetes as an architecture and deployment pattern. |
+| Kubernetes model-serving fleet and gateway | Phase 3 Lessons 01, 06, 08 and 12; Phase 5 Lesson 13 | Map model servers, gateway, scheduler and serving pools to Kubernetes resources and traffic paths. |
+
+**Local-lab boundary:** The user's MacBook M1 with 8 GB unified memory remains the required hands-on environment. GPU fleet, NVIDIA-specific configuration, multi-GPU execution, and production llm-d deployments are architecture/configuration/simulation exercises unless suitable hardware becomes available. Do not make paid cloud GPU or remote GPU access a prerequisite.
+
+**Source fidelity note:** The video is a companion resource. We will teach the roadmap's full scope rather than assume the video covers every lesson. The 24:30 bookmark is preserved as supplied; video chapter boundaries at that exact timestamp have not been independently verified.
+
 ## Rules for continuing the journey
 
 1. This six-phase roadmap is the canonical path. Do not create alternate roadmaps or reorder phases casually.
