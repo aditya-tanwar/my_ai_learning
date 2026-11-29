@@ -254,6 +254,22 @@ To keep the journey focused on the target role:
 - **Phase 1 lessons 12–19:** planned.
 - **Phases 2–6:** planned.
 
+## Fresh learning pass — started 2026-11-28
+
+The learner requested a fresh pass through Phase 1. The historical statuses in the lesson table above are preserved as the earlier learning record. The following section tracks the fresh pass so that earlier work is not confused with current-pass evidence.
+
+| Lesson | Fresh-pass status | Knowledge check | Practical |
+|---|---|---|---|
+| 01 — What Is Artificial Intelligence? | [x] Learner reported lesson complete | A first question was answered correctly; a full scored check is not recorded | Not recorded |
+| 02 — Traditional Machine Learning | [~] Lesson covered | 6/6 | Pending |
+| 03 — Classification, Regression and Model Evaluation | [~] Lesson covered | 6/8; review/remediation still needed | Pending |
+| 04 — Overfitting, Underfitting, Bias and Variance | [~] Lesson revisited | Pending; learner moved to the next lesson before submitting this pass's check | Pending |
+| 05 — Model Training Fundamentals | [~] Lesson covered | 8/8 | Pending |
+| 06 — Neural Networks and the Perceptron | [~] Lesson content delivered | Pending | Pending |
+| 07–19 | [ ] Not yet started in the fresh pass | — | — |
+
+**Fresh-pass next activity:** Complete Lesson 06's knowledge check, then its practical. Complete outstanding checks and practicals before treating lessons as reviewed complete. Do not mark a lesson [✓] solely because the lesson explanation was delivered or the learner said "done".
+
 ## Rules for continuing the journey
 
 1. This six-phase roadmap is the canonical path. Do not create alternate roadmaps or reorder phases casually.
