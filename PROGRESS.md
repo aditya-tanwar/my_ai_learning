@@ -51,7 +51,7 @@ Every lesson should include:
 | 05 | Model Training Fundamentals | Parameters, weights, bias, hyperparameters, loss, optimizers, batches, steps and epochs | [~] Taught — knowledge check 7/8; practical exercise pending |
 | 06 | Neural Networks and the Perceptron | Neurons, layers, weights, bias, activation functions and the perceptron | [x] Learner-confirmed complete |
 | 07 | How Neural Networks Learn | Forward propagation, loss, gradients, backpropagation, chain-rule intuition and optimizers | [x] Learner-confirmed complete — practical and knowledge check reported complete; review not recorded |
-| 08 | Feature Types and Feature Engineering | Feature types; feature selection; feature creation/derivation; encoding and feature representation; feature transformations; conceptual introduction to training-serving feature consistency | [~] Taught — learner confirmed complete in fresh pass; knowledge check and practical deferred |
+| 08 | Feature Types and Feature Engineering | Feature types; feature selection; feature creation/derivation; encoding and feature representation; feature transformations; conceptual introduction to training-serving feature consistency | [x] Learner-confirmed complete in fresh pass; knowledge check and practical deferred |
 | 09 | Data Preprocessing and Data Quality | Data-quality dimensions; schema validation and data contracts; missing/invalid/duplicate/stale records; quality gates and quarantine; approved preprocessing policies and reproducible input handling | [~] Revised lesson taught in fresh pass; knowledge check pending; practical deferred |
 | 10 | Model Baselines and Imbalanced Datasets | Baselines, class weights, sampling, ROC-AUC, PR-AUC and metric selection | [~] Taught — knowledge check and practical exercise pending |
 | 11 | Responsible AI and ML Reproducibility | Bias, fairness, explainability, privacy, lineage, experiment tracking, artifact/configuration versioning and governance | [~] Taught — knowledge check and practical exercise pending |
@@ -252,8 +252,8 @@ To keep the journey focused on the target role:
 - **Phase 1 lessons 04–05:** taught; practical work pending.
 - **Phase 1 lesson 06:** learner-confirmed complete.
 - **Phase 1 lesson 07:** learner-confirmed complete; review not recorded.
-- **Phase 1 lesson 08:** taught; knowledge check and practical review pending.
-- **Phase 1 lessons 09–10:** taught; knowledge checks and practical exercises pending.
+- **Fresh pass through Phase 1:** Lessons 01–09 have been taught or revisited; Lesson 08 is learner-confirmed complete and revised Lesson 09 has been taught.
+- **Hands-on practicals for the fresh pass:** intentionally deferred until all Phase 1 fundamentals (Lessons 01–19) have been taught; see the practical-work strategy and fresh-pass table.
 - **Phase 1 lesson 11:** taught; knowledge check and practical exercise pending.
 - **Phase 1 lessons 12–19:** planned.
 - **Phases 2–6:** planned.
@@ -264,11 +264,11 @@ The learner requested a fresh pass through Phase 1. The historical statuses in t
 
 | Lesson | Fresh-pass status | Knowledge check | Practical |
 |---|---|---|---|
-| 01 — What Is Artificial Intelligence? | [x] Learner reported lesson complete | A first question was answered correctly; a full scored check is not recorded | Not recorded |
-| 02 — Traditional Machine Learning | [~] Lesson covered | 6/6 | Pending |
-| 03 — Classification, Regression and Model Evaluation | [~] Lesson covered | 6/8; review/remediation still needed | Pending |
-| 04 — Overfitting, Underfitting, Bias and Variance | [~] Lesson revisited | Pending; learner moved to the next lesson before submitting this pass's check | Pending |
-| 05 — Model Training Fundamentals | [~] Lesson covered | 8/8 | Pending |
+| 01 — What Is Artificial Intelligence? | [x] Learner reported lesson complete | A first question was answered correctly; a full scored check is not recorded | Deferred until Phase 1 fundamentals are complete |
+| 02 — Traditional Machine Learning | [~] Lesson covered | 6/6 | Deferred until Phase 1 fundamentals are complete |
+| 03 — Classification, Regression and Model Evaluation | [~] Lesson covered | 6/8; review/remediation still needed | Deferred until Phase 1 fundamentals are complete |
+| 04 — Overfitting, Underfitting, Bias and Variance | [~] Lesson revisited | Pending; learner moved to the next lesson before submitting this pass's check | Deferred until Phase 1 fundamentals are complete |
+| 05 — Model Training Fundamentals | [~] Lesson covered | 8/8 | Deferred until Phase 1 fundamentals are complete |
 | 06 — Neural Networks and the Perceptron | [~] Lesson content delivered | Pending | Deferred until Phase 1 fundamentals are complete |
 | 07 — How Neural Networks Learn | [~] Lesson content delivered; learner moved forward | Pending in fresh pass | Deferred until Phase 1 fundamentals are complete |
 | 08 — Feature Types and Feature Engineering | [x] Learner confirmed lesson complete | Pending | Deferred until Phase 1 fundamentals are complete |
