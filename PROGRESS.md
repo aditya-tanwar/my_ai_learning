@@ -21,6 +21,10 @@ Each lesson has an explicit status:
 
 A lesson is not marked reviewed complete just because its content has been read. We will update the status after the actual knowledge check and practical exercise. Phase completion requires its exit criteria and practical outcome to be met.
 
+### Learning and practical-work strategy
+
+The learner prefers to understand the full Phase 1 foundation before starting implementation exercises. During Phase 1, teach concepts, infrastructure relevance, architecture/workflow examples and knowledge checks, but do not require coding, Docker, Kubernetes or other hands-on implementation unless the learner explicitly asks. Maintain a practical backlog for every lesson. After all 19 Phase 1 lessons have been taught, review and complete the relevant fundamentals practicals in a consolidated sequence before progressing into the implementation-heavy phases. Phase 2 onward remains the structured hands-on deployment path. Practical work being deferred does not mean it has been completed; track it as deferred/pending.
+
 Every lesson should include:
 1. Clear first-principles explanations and accurate terminology.
 2. Architecture diagrams or workflows where they improve understanding.
@@ -47,8 +51,8 @@ Every lesson should include:
 | 05 | Model Training Fundamentals | Parameters, weights, bias, hyperparameters, loss, optimizers, batches, steps and epochs | [~] Taught — knowledge check 7/8; practical exercise pending |
 | 06 | Neural Networks and the Perceptron | Neurons, layers, weights, bias, activation functions and the perceptron | [x] Learner-confirmed complete |
 | 07 | How Neural Networks Learn | Forward propagation, loss, gradients, backpropagation, chain-rule intuition and optimizers | [x] Learner-confirmed complete — practical and knowledge check reported complete; review not recorded |
-| 08 | Feature Types and Feature Engineering | Numerical/categorical, continuous/discrete, nominal/ordinal; encoding; feature selection; feature pipelines; training-serving consistency | [~] Taught — knowledge check and practical exercise pending review |
-| 09 | Data Preprocessing and Data Quality | Missing values, outliers, scaling, normalization, standardization, data validation and preprocessing pipelines | [~] Taught — knowledge check and practical exercise pending |
+| 08 | Feature Types and Feature Engineering | Feature types; feature selection; feature creation/derivation; encoding and feature representation; feature transformations; conceptual introduction to training-serving feature consistency | [~] Taught — learner confirmed complete in fresh pass; knowledge check and practical deferred |
+| 09 | Data Preprocessing and Data Quality | Data-quality dimensions; schema validation and data contracts; missing/invalid/duplicate/stale records; quality gates and quarantine; approved preprocessing policies and reproducible input handling | [~] Revised lesson taught in fresh pass; knowledge check pending; practical deferred |
 | 10 | Model Baselines and Imbalanced Datasets | Baselines, class weights, sampling, ROC-AUC, PR-AUC and metric selection | [~] Taught — knowledge check and practical exercise pending |
 | 11 | Responsible AI and ML Reproducibility | Bias, fairness, explainability, privacy, lineage, experiment tracking, artifact/configuration versioning and governance | [~] Taught — knowledge check and practical exercise pending |
 | 12 | Tensors, Shapes, Data Types and Devices | Scalars, vectors, matrices, tensors, dimensions, shapes, indexing, data types, CPU/GPU devices and memory intuition | [ ] Planned |
@@ -265,10 +269,13 @@ The learner requested a fresh pass through Phase 1. The historical statuses in t
 | 03 — Classification, Regression and Model Evaluation | [~] Lesson covered | 6/8; review/remediation still needed | Pending |
 | 04 — Overfitting, Underfitting, Bias and Variance | [~] Lesson revisited | Pending; learner moved to the next lesson before submitting this pass's check | Pending |
 | 05 — Model Training Fundamentals | [~] Lesson covered | 8/8 | Pending |
-| 06 — Neural Networks and the Perceptron | [~] Lesson content delivered | Pending | Pending |
-| 07–19 | [ ] Not yet started in the fresh pass | — | — |
+| 06 — Neural Networks and the Perceptron | [~] Lesson content delivered | Pending | Deferred until Phase 1 fundamentals are complete |
+| 07 — How Neural Networks Learn | [~] Lesson content delivered; learner moved forward | Pending in fresh pass | Deferred until Phase 1 fundamentals are complete |
+| 08 — Feature Types and Feature Engineering | [x] Learner confirmed lesson complete | Pending | Deferred until Phase 1 fundamentals are complete |
+| 09 — Data Preprocessing and Data Quality | [~] Revised lesson taught | Pending | Deferred until Phase 1 fundamentals are complete |
+| 10–19 | [ ] Not yet started in the fresh pass | — | Deferred until Phase 1 fundamentals are complete |
 
-**Fresh-pass next activity:** Complete Lesson 06's knowledge check, then its practical. Complete outstanding checks and practicals before treating lessons as reviewed complete. Do not mark a lesson [✓] solely because the lesson explanation was delivered or the learner said "done".
+**Fresh-pass next activity:** Continue with Lesson 10 after the learner completes or chooses to defer Lesson 9's knowledge check. Keep implementation exercises deferred until all Phase 1 fundamentals (Lessons 01–19) have been taught. Then revisit the practical backlog in a consolidated sequence. Knowledge checks remain separate from practical implementation; do not mark a lesson [✓] without the required review evidence.
 
 ## Companion resource — AI Infrastructure Explained (KodeKloud)
 
@@ -302,7 +309,7 @@ The learner requested a fresh pass through Phase 1. The historical statuses in t
 7. After a lesson, update this file's status only according to the progress definitions above.
 8. When a lesson is marked complete, preserve the knowledge-check result and practical-review outcome where known.
 9. Individual lesson documents may be added as we study them. This file remains the master index and progress tracker.
-10. The next learning activity is to close the outstanding Phase 1 knowledge checks and practical exercises, then continue with the remaining Phase 1 lessons in order.
+10. Continue teaching Phase 1 lessons in order. The learner has chosen to defer hands-on practical implementation until all Phase 1 fundamentals (Lessons 01–19) have been taught; preserve a practical backlog and revisit it before/alongside the transition into Phase 2.
 11. New topics added in this review are part of the same canonical roadmap. They do not create a separate track; learn them in their assigned phase and only at the depth required for platform engineering.
 
 
