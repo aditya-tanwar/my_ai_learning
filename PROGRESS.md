@@ -343,3 +343,16 @@ These references inform the topics, not a requirement to adopt every product:
 - OWASP GenAI Security Project — 2026 LLM and agentic application security risks: https://genai.owasp.org/
 
 **Scope guardrail:** We will not turn this into a survey of every AI framework or a research course. vLLM remains the primary serving implementation for hands-on depth; alternatives are learned when they clarify architecture, interoperability or operational trade-offs. Kueue, Gateway API Inference Extension and Dynamo are introduced when their platform problems arise, not treated as mandatory prerequisites for every deployment.
+
+## Validation log — 2026-12-22
+
+Review of this file against its own rules. Changes made:
+
+- Portfolio projects 04 and 06 said GPU work, but the Phase 3 and Phase 5 boundaries say GPU hardware is out of scope for the local lab. Added local-lab boundary notes to both rows.
+- The progress snapshot did not mention Phase 1 lesson 10, which the lesson table marks as taught. Added it.
+
+Open items (not changed, need the learner's input):
+
+- Phase 1 lesson 06 has a learner-confirmed status but no knowledge check result recorded. Rule 8 asks for the result where known.
+- The fresh-pass table has no row for lesson 11. The table groups lessons 10 to 19 as not yet started, but the historical table and the snapshot show lesson 11 as taught. Confirm its fresh-pass status.
+- Lessons 10 and 11 are taught in the historical record but not started in the fresh pass. Confirm whether the fresh pass should cover them again before lesson 12.
